@@ -1,7 +1,7 @@
 {
   "name": "Scaled Sources",
   "short_name": "Scaled Sources",
-  "description": "Code generators for high-performance market data infrastructure.",
+  "description": "Deterministic code generators for binary protocols and distributed systems.",
   "dir": "auto",
   "lang": "en-US",
   "display": "standalone",
