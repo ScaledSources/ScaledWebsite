@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/24tl39b1n4je9.css","style"]
+:HL["/_next/static/chunks/17nz3vu7b5hyi.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"resources","h":96,"c":"$Q2"}]]
 0:{"b":"scaled-sources-website","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
