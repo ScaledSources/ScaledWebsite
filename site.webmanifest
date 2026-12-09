@@ -1,7 +1,7 @@
 {
   "name": "Scaled Sources",
   "short_name": "Scaled Sources",
-  "description": "Deterministic code generators for binary protocols and distributed systems.",
+  "description": "Deterministic code generation for distributed systems.",
   "dir": "auto",
   "lang": "en-US",
   "display": "standalone",
